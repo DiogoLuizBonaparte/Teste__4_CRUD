@@ -1,0 +1,318 @@
+[
+  {
+    "id": 1,
+    "name": "Luke Skywalker",
+    "species": "Human",
+    "birthYear": "19BBY",
+    "homeworld": {
+      "planet": "Tatooine",
+      "region": "Outer Rim"
+    },
+    "affiliations": [
+      "Rebel Alliance",
+      "Jedi Order"
+    ],
+    "status": {
+      "forceSensitive": true,
+      "alignment": "Light Side"
+    }
+  },
+  {
+    "id": 2,
+    "name": "Leia Organa",
+    "species": "Human",
+    "birthYear": "19BBY",
+    "homeworld": {
+      "planet": "Alderaan",
+      "region": "Core Worlds"
+    },
+    "affiliations": [
+      "Rebel Alliance",
+      "New Republic"
+    ],
+    "status": {
+      "forceSensitive": true,
+      "alignment": "Light Side"
+    }
+  },
+  {
+    "id": 3,
+    "name": "Darth Vader",
+    "species": "Human",
+    "birthYear": "41.9BBY",
+    "homeworld": {
+      "planet": "Tatooine",
+      "region": "Outer Rim"
+    },
+    "affiliations": [
+      "Sith",
+      "Galactic Empire"
+    ],
+    "status": {
+      "forceSensitive": true,
+      "alignment": "Dark Side"
+    }
+  },
+  {
+    "id": 4,
+    "name": "Obi-Wan Kenobi",
+    "species": "Human",
+    "birthYear": "57BBY",
+    "homeworld": {
+      "planet": "Stewjon",
+      "region": "Unknown Regions"
+    },
+    "affiliations": [
+      "Jedi Order",
+      "Galactic Republic"
+    ],
+    "status": {
+      "forceSensitive": true,
+      "alignment": "Light Side"
+    }
+  },
+  {
+    "id": 5,
+    "name": "Han Solo",
+    "species": "Human",
+    "birthYear": "29BBY",
+    "homeworld": {
+      "planet": "Corellia",
+      "region": "Core Worlds"
+    },
+    "affiliations": [
+      "Rebel Alliance"
+    ],
+    "status": {
+      "forceSensitive": false,
+      "alignment": "Neutral"
+    }
+  },
+  {
+    "id": 6,
+    "name": "Darth Revan",
+    "species": "Human",
+    "birthYear": "3994BBY",
+    "homeworld": {
+      "planet": "Unknown",
+      "region": "Outer Rim"
+    },
+    "affiliations": [
+      "Jedi Order",
+      "Sith Empire"
+    ],
+    "status": {
+      "forceSensitive": true,
+      "alignment": "Light and Dark"
+    }
+  },
+  {
+    "id": 7,
+    "name": "Bastila Shan",
+    "species": "Human",
+    "birthYear": "3996BBY",
+    "homeworld": {
+      "planet": "Talravin",
+      "region": "Mid Rim"
+    },
+    "affiliations": [
+      "Jedi Order",
+      "Galactic Republic"
+    ],
+    "status": {
+      "forceSensitive": true,
+      "alignment": "Light Side"
+    }
+  },
+  {
+    "id": 8,
+    "name": "HK-47",
+    "species": "Droid",
+    "birthYear": "3996BBY",
+    "homeworld": {
+      "planet": "Unknown",
+      "region": "Unknown"
+    },
+    "affiliations": [
+      "Sith Empire",
+      "Independent"
+    ],
+    "status": {
+      "forceSensitive": false,
+      "alignment": "Neutral"
+    }
+  },
+  {
+    "id": 9,
+    "name": "Cassian Andor",
+    "species": "Human",
+    "birthYear": "26BBY",
+    "homeworld": {
+      "planet": "Kenari",
+      "region": "Outer Rim"
+    },
+    "affiliations": [
+      "Rebel Alliance"
+    ],
+    "status": {
+      "forceSensitive": false,
+      "alignment": "Light Side"
+    }
+  },
+  {
+    "id": 10,
+    "name": "Mon Mothma",
+    "species": "Human",
+    "birthYear": "48BBY",
+    "homeworld": {
+      "planet": "Chandrila",
+      "region": "Core Worlds"
+    },
+    "affiliations": [
+      "Rebel Alliance"
+    ],
+    "status": {
+      "forceSensitive": false,
+      "alignment": "Light Side"
+    }
+  },
+  {
+    "id": 11,
+    "name": "Luthen Rael",
+    "species": "Human",
+    "birthYear": "Unknown",
+    "homeworld": {
+      "planet": "Unknown",
+      "region": "Unknown"
+    },
+    "affiliations": [
+      "Rebel Alliance"
+    ],
+    "status": {
+      "forceSensitive": false,
+      "alignment": "Light Side"
+    }
+  },
+  {
+    "id": 12,
+    "name": "Dedra Meero",
+    "species": "Human",
+    "birthYear": "Unknown",
+    "homeworld": {
+      "planet": "Unknown",
+      "region": "Core Worlds"
+    },
+    "affiliations": [
+      "Galactic Empire"
+    ],
+    "status": {
+      "forceSensitive": false,
+      "alignment": "Dark Side"
+    }
+  },
+  {
+    "id": 13,
+    "name": "Cal Kestis",
+    "species": "Human",
+    "birthYear": "32BBY",
+    "homeworld": {
+      "planet": "Coruscant",
+      "region": "Core Worlds"
+    },
+    "affiliations": [
+      "Jedi Order"
+    ],
+    "status": {
+      "forceSensitive": true,
+      "alignment": "Light Side"
+    }
+  },
+  {
+    "id": 14,
+    "name": "Cere Junda",
+    "species": "Human",
+    "birthYear": "Unknown",
+    "homeworld": {
+      "planet": "Unknown",
+      "region": "Unknown"
+    },
+    "affiliations": [
+      "Jedi Order"
+    ],
+    "status": {
+      "forceSensitive": true,
+      "alignment": "Light Side"
+    }
+  },
+  {
+    "id": 15,
+    "name": "Grand Admiral Thrawn",
+    "species": "Chiss",
+    "birthYear": "59BBY",
+    "homeworld": {
+      "planet": "Csilla",
+      "region": "Unknown Regions"
+    },
+    "affiliations": [
+      "Galactic Empire",
+      "Chiss Ascendancy"
+    ],
+    "status": {
+      "forceSensitive": false,
+      "alignment": "Imperial"
+    }
+  },
+  {
+    "id": 16,
+    "name": "Mara Jade",
+    "species": "Human",
+    "birthYear": "17BBY",
+    "homeworld": {
+      "planet": "Unknown",
+      "region": "Unknown"
+    },
+    "affiliations": [
+      "Galactic Empire",
+      "Jedi Order"
+    ],
+    "status": {
+      "forceSensitive": true,
+      "alignment": "Light Side"
+    }
+  },
+  {
+    "id": 17,
+    "name": "Darth Plagueis",
+    "species": "Muun",
+    "birthYear": "Unknown",
+    "homeworld": {
+      "planet": "Muunilinst",
+      "region": "Core Worlds"
+    },
+    "affiliations": [
+      "Sith"
+    ],
+    "status": {
+      "forceSensitive": true,
+      "alignment": "Dark Side"
+    }
+  },
+  {
+    "id": 18,
+    "name": "Darth Sidious",
+    "species": "Human",
+    "birthYear": "84BBY",
+    "homeworld": {
+      "planet": "Naboo",
+      "region": "Mid Rim"
+    },
+    "affiliations": [
+      "Sith",
+      "Galactic Empire"
+    ],
+    "status": {
+      "forceSensitive": true,
+      "alignment": "Dark Side"
+    }
+  }
+]

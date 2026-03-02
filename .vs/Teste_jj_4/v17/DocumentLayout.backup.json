@@ -1,0 +1,262 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Bonaparte\\source\\repos\\Teste_jj_4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3FFA9AAA-2691-4E49-A65A-C2C863CA1EEF}|Teste_jj_4\\Teste_jj_4.csproj|c:\\users\\bonaparte\\source\\repos\\teste_jj_4\\teste_jj_4\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3FFA9AAA-2691-4E49-A65A-C2C863CA1EEF}|Teste_jj_4\\Teste_jj_4.csproj|solutionrelative:teste_jj_4\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FFA9AAA-2691-4E49-A65A-C2C863CA1EEF}|Teste_jj_4\\Teste_jj_4.csproj|c:\\users\\bonaparte\\source\\repos\\teste_jj_4\\teste_jj_4\\controllers\\characterscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FFA9AAA-2691-4E49-A65A-C2C863CA1EEF}|Teste_jj_4\\Teste_jj_4.csproj|solutionrelative:teste_jj_4\\controllers\\characterscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FFA9AAA-2691-4E49-A65A-C2C863CA1EEF}|Teste_jj_4\\Teste_jj_4.csproj|c:\\users\\bonaparte\\source\\repos\\teste_jj_4\\teste_jj_4\\data\\characters.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3FFA9AAA-2691-4E49-A65A-C2C863CA1EEF}|Teste_jj_4\\Teste_jj_4.csproj|solutionrelative:teste_jj_4\\data\\characters.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FFA9AAA-2691-4E49-A65A-C2C863CA1EEF}|Teste_jj_4\\Teste_jj_4.csproj|c:\\users\\bonaparte\\source\\repos\\teste_jj_4\\teste_jj_4\\dto\\characterupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FFA9AAA-2691-4E49-A65A-C2C863CA1EEF}|Teste_jj_4\\Teste_jj_4.csproj|solutionrelative:teste_jj_4\\dto\\characterupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FFA9AAA-2691-4E49-A65A-C2C863CA1EEF}|Teste_jj_4\\Teste_jj_4.csproj|c:\\users\\bonaparte\\source\\repos\\teste_jj_4\\teste_jj_4\\dto\\statusdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FFA9AAA-2691-4E49-A65A-C2C863CA1EEF}|Teste_jj_4\\Teste_jj_4.csproj|solutionrelative:teste_jj_4\\dto\\statusdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FFA9AAA-2691-4E49-A65A-C2C863CA1EEF}|Teste_jj_4\\Teste_jj_4.csproj|c:\\users\\bonaparte\\source\\repos\\teste_jj_4\\teste_jj_4\\models\\status.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FFA9AAA-2691-4E49-A65A-C2C863CA1EEF}|Teste_jj_4\\Teste_jj_4.csproj|solutionrelative:teste_jj_4\\models\\status.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FFA9AAA-2691-4E49-A65A-C2C863CA1EEF}|Teste_jj_4\\Teste_jj_4.csproj|c:\\users\\bonaparte\\source\\repos\\teste_jj_4\\teste_jj_4\\repositories\\characterrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FFA9AAA-2691-4E49-A65A-C2C863CA1EEF}|Teste_jj_4\\Teste_jj_4.csproj|solutionrelative:teste_jj_4\\repositories\\characterrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FFA9AAA-2691-4E49-A65A-C2C863CA1EEF}|Teste_jj_4\\Teste_jj_4.csproj|c:\\users\\bonaparte\\source\\repos\\teste_jj_4\\teste_jj_4\\repositories\\icharacterrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FFA9AAA-2691-4E49-A65A-C2C863CA1EEF}|Teste_jj_4\\Teste_jj_4.csproj|solutionrelative:teste_jj_4\\repositories\\icharacterrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FFA9AAA-2691-4E49-A65A-C2C863CA1EEF}|Teste_jj_4\\Teste_jj_4.csproj|c:\\users\\bonaparte\\source\\repos\\teste_jj_4\\teste_jj_4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FFA9AAA-2691-4E49-A65A-C2C863CA1EEF}|Teste_jj_4\\Teste_jj_4.csproj|solutionrelative:teste_jj_4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FFA9AAA-2691-4E49-A65A-C2C863CA1EEF}|Teste_jj_4\\Teste_jj_4.csproj|c:\\users\\bonaparte\\source\\repos\\teste_jj_4\\teste_jj_4\\models\\character.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FFA9AAA-2691-4E49-A65A-C2C863CA1EEF}|Teste_jj_4\\Teste_jj_4.csproj|solutionrelative:teste_jj_4\\models\\character.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FFA9AAA-2691-4E49-A65A-C2C863CA1EEF}|Teste_jj_4\\Teste_jj_4.csproj|c:\\users\\bonaparte\\source\\repos\\teste_jj_4\\teste_jj_4\\dto\\charactercreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FFA9AAA-2691-4E49-A65A-C2C863CA1EEF}|Teste_jj_4\\Teste_jj_4.csproj|solutionrelative:teste_jj_4\\dto\\charactercreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FFA9AAA-2691-4E49-A65A-C2C863CA1EEF}|Teste_jj_4\\Teste_jj_4.csproj|c:\\users\\bonaparte\\source\\repos\\teste_jj_4\\teste_jj_4\\dto\\homeworlddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FFA9AAA-2691-4E49-A65A-C2C863CA1EEF}|Teste_jj_4\\Teste_jj_4.csproj|solutionrelative:teste_jj_4\\dto\\homeworlddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FFA9AAA-2691-4E49-A65A-C2C863CA1EEF}|Teste_jj_4\\Teste_jj_4.csproj|c:\\users\\bonaparte\\source\\repos\\teste_jj_4\\teste_jj_4\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FFA9AAA-2691-4E49-A65A-C2C863CA1EEF}|Teste_jj_4\\Teste_jj_4.csproj|solutionrelative:teste_jj_4\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FFA9AAA-2691-4E49-A65A-C2C863CA1EEF}|Teste_jj_4\\Teste_jj_4.csproj|c:\\users\\bonaparte\\source\\repos\\teste_jj_4\\teste_jj_4\\models\\homeworld.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FFA9AAA-2691-4E49-A65A-C2C863CA1EEF}|Teste_jj_4\\Teste_jj_4.csproj|solutionrelative:teste_jj_4\\models\\homeworld.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Bonaparte\\source\\repos\\Teste_jj_4\\Teste_jj_4\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Teste_jj_4\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Bonaparte\\source\\repos\\Teste_jj_4\\Teste_jj_4\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Teste_jj_4\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-02T03:30:02.456Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "StatusDto.cs",
+              "DocumentMoniker": "C:\\Users\\Bonaparte\\source\\repos\\Teste_jj_4\\Teste_jj_4\\DTO\\StatusDto.cs",
+              "RelativeDocumentMoniker": "Teste_jj_4\\DTO\\StatusDto.cs",
+              "ToolTip": "C:\\Users\\Bonaparte\\source\\repos\\Teste_jj_4\\Teste_jj_4\\DTO\\StatusDto.cs",
+              "RelativeToolTip": "Teste_jj_4\\DTO\\StatusDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T03:12:49.049Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CharacterRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Bonaparte\\source\\repos\\Teste_jj_4\\Teste_jj_4\\Repositories\\CharacterRepository.cs",
+              "RelativeDocumentMoniker": "Teste_jj_4\\Repositories\\CharacterRepository.cs",
+              "ToolTip": "C:\\Users\\Bonaparte\\source\\repos\\Teste_jj_4\\Teste_jj_4\\Repositories\\CharacterRepository.cs",
+              "RelativeToolTip": "Teste_jj_4\\Repositories\\CharacterRepository.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAcwCwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T02:22:12.268Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Status.cs",
+              "DocumentMoniker": "C:\\Users\\Bonaparte\\source\\repos\\Teste_jj_4\\Teste_jj_4\\Models\\Status.cs",
+              "RelativeDocumentMoniker": "Teste_jj_4\\Models\\Status.cs",
+              "ToolTip": "C:\\Users\\Bonaparte\\source\\repos\\Teste_jj_4\\Teste_jj_4\\Models\\Status.cs",
+              "RelativeToolTip": "Teste_jj_4\\Models\\Status.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T01:46:56.939Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CharacterUpdateDto.cs",
+              "DocumentMoniker": "C:\\Users\\Bonaparte\\source\\repos\\Teste_jj_4\\Teste_jj_4\\DTO\\CharacterUpdateDto.cs",
+              "RelativeDocumentMoniker": "Teste_jj_4\\DTO\\CharacterUpdateDto.cs",
+              "ToolTip": "C:\\Users\\Bonaparte\\source\\repos\\Teste_jj_4\\Teste_jj_4\\DTO\\CharacterUpdateDto.cs",
+              "RelativeToolTip": "Teste_jj_4\\DTO\\CharacterUpdateDto.cs",
+              "ViewState": "AgIAAAQAAAAwMzMzMzMbwBcAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T02:59:39.965Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "characters.json",
+              "DocumentMoniker": "C:\\Users\\Bonaparte\\source\\repos\\Teste_jj_4\\Teste_jj_4\\Data\\characters.json",
+              "RelativeDocumentMoniker": "Teste_jj_4\\Data\\characters.json",
+              "ToolTip": "C:\\Users\\Bonaparte\\source\\repos\\Teste_jj_4\\Teste_jj_4\\Data\\characters.json",
+              "RelativeToolTip": "Teste_jj_4\\Data\\characters.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD0BAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-02T01:49:31.589Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CharactersController.cs",
+              "DocumentMoniker": "C:\\Users\\Bonaparte\\source\\repos\\Teste_jj_4\\Teste_jj_4\\Controllers\\CharactersController.cs",
+              "RelativeDocumentMoniker": "Teste_jj_4\\Controllers\\CharactersController.cs",
+              "ToolTip": "C:\\Users\\Bonaparte\\source\\repos\\Teste_jj_4\\Teste_jj_4\\Controllers\\CharactersController.cs",
+              "RelativeToolTip": "Teste_jj_4\\Controllers\\CharactersController.cs",
+              "ViewState": "AgIAAGgAAAAAAAAAAAAWwD4AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T02:28:32.08Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ICharacterRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Bonaparte\\source\\repos\\Teste_jj_4\\Teste_jj_4\\Repositories\\ICharacterRepository.cs",
+              "RelativeDocumentMoniker": "Teste_jj_4\\Repositories\\ICharacterRepository.cs",
+              "ToolTip": "C:\\Users\\Bonaparte\\source\\repos\\Teste_jj_4\\Teste_jj_4\\Repositories\\ICharacterRepository.cs",
+              "RelativeToolTip": "Teste_jj_4\\Repositories\\ICharacterRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAgAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T02:14:08.265Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Bonaparte\\source\\repos\\Teste_jj_4\\Teste_jj_4\\Program.cs",
+              "RelativeDocumentMoniker": "Teste_jj_4\\Program.cs",
+              "ToolTip": "C:\\Users\\Bonaparte\\source\\repos\\Teste_jj_4\\Teste_jj_4\\Program.cs",
+              "RelativeToolTip": "Teste_jj_4\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T01:30:14.982Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CharacterCreateDto.cs",
+              "DocumentMoniker": "C:\\Users\\Bonaparte\\source\\repos\\Teste_jj_4\\Teste_jj_4\\DTO\\CharacterCreateDto.cs",
+              "RelativeDocumentMoniker": "Teste_jj_4\\DTO\\CharacterCreateDto.cs",
+              "ToolTip": "C:\\Users\\Bonaparte\\source\\repos\\Teste_jj_4\\Teste_jj_4\\DTO\\CharacterCreateDto.cs*",
+              "RelativeToolTip": "Teste_jj_4\\DTO\\CharacterCreateDto.cs*",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwBEAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T02:59:15.353Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "HomeworldDto.cs",
+              "DocumentMoniker": "C:\\Users\\Bonaparte\\source\\repos\\Teste_jj_4\\Teste_jj_4\\DTO\\HomeworldDto.cs",
+              "RelativeDocumentMoniker": "Teste_jj_4\\DTO\\HomeworldDto.cs",
+              "ToolTip": "C:\\Users\\Bonaparte\\source\\repos\\Teste_jj_4\\Teste_jj_4\\DTO\\HomeworldDto.cs",
+              "RelativeToolTip": "Teste_jj_4\\DTO\\HomeworldDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T03:12:28.392Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Character.cs",
+              "DocumentMoniker": "C:\\Users\\Bonaparte\\source\\repos\\Teste_jj_4\\Teste_jj_4\\Models\\Character.cs",
+              "RelativeDocumentMoniker": "Teste_jj_4\\Models\\Character.cs",
+              "ToolTip": "C:\\Users\\Bonaparte\\source\\repos\\Teste_jj_4\\Teste_jj_4\\Models\\Character.cs",
+              "RelativeToolTip": "Teste_jj_4\\Models\\Character.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T01:42:28.335Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\Users\\Bonaparte\\source\\repos\\Teste_jj_4\\Teste_jj_4\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "Teste_jj_4\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\Users\\Bonaparte\\source\\repos\\Teste_jj_4\\Teste_jj_4\\Controllers\\WeatherForecastController.cs*",
+              "RelativeToolTip": "Teste_jj_4\\Controllers\\WeatherForecastController.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T03:23:29.948Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Homeworld.cs",
+              "DocumentMoniker": "C:\\Users\\Bonaparte\\source\\repos\\Teste_jj_4\\Teste_jj_4\\Models\\Homeworld.cs",
+              "RelativeDocumentMoniker": "Teste_jj_4\\Models\\Homeworld.cs",
+              "ToolTip": "C:\\Users\\Bonaparte\\source\\repos\\Teste_jj_4\\Teste_jj_4\\Models\\Homeworld.cs",
+              "RelativeToolTip": "Teste_jj_4\\Models\\Homeworld.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T01:46:26.124Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
